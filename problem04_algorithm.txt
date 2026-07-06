@@ -1,0 +1,8 @@
+
+
+Step 1: Start.
+Step 2: Ask the student. Store it as grade.
+Step 3: Check the quiz.
+Step 4: If Passed, display "Passed".
+Step 5: If Failed, display "Failed".
+Step 6: End.

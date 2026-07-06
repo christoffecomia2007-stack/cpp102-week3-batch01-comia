@@ -1,0 +1,8 @@
+
+
+Step 1: Start.
+Step 2: Ask the student. Store it as grade.
+Step 3: Check the final grade.
+Step 4: If yes, display "yes".
+Step 5: If no, display "no".
+Step 6: End.

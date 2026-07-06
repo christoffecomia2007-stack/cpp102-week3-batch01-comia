@@ -1,0 +1,6 @@
+START
+INPUT final grade
+INPUT quiz average
+PROCESS sum = exam score + project
+DISPLAY final grade
+END

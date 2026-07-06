@@ -1,0 +1,7 @@
+
+
+Step 1: Start.
+Step 2: Ask the the user student
+Step 3: Check if item own price
+Step 4: Process price and quantity
+Step 6: End.

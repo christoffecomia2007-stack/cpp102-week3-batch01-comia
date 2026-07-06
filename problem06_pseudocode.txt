@@ -1,0 +1,6 @@
+
+START
+INPUT PAID
+PROCESS sum = hours work + gross pay
+DISPLAY result
+END

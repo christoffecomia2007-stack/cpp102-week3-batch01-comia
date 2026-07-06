@@ -1,0 +1,8 @@
+
+
+Step 1:Start
+Step 2: Ask the user part-working student. Store it as hourly rate.
+Step 3: Check the numbers of hours.
+Step 4: If yes, display "yes".
+Step 5: If no, display "no".
+Step 6: End.

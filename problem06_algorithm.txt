@@ -1,0 +1,6 @@
+
+Step 1: Start.
+Step 2: Ask the employee. 
+Step 3: Check the rate for over time.
+Step 4: Process the result
+Step 5: End.

@@ -1,0 +1,8 @@
+
+
+Step 1: Start
+Step 2: Ask for the lenght and width
+Step 3: check if the rectungular plot
+Step 4: If yes, display "Passed".
+Step 5: If no, display "Failed".
+Step 6: End.

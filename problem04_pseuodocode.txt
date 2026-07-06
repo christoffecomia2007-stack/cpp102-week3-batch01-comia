@@ -1,0 +1,6 @@
+
+START
+INPUT three quiz
+PROCESS sum = Passed + Failed
+DISPLAY score
+END

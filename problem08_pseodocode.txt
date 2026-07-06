@@ -1,0 +1,8 @@
+START
+INPUT grade
+IF grade >= 70 THEN
+DISPLAY "Passed"
+ELSE
+DISPLAY "Failed"
+END IF
+END

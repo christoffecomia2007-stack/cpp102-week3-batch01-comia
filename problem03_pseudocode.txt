@@ -1,0 +1,6 @@
+START
+INPUT hour rate
+INPUT hour work
+PROCESS sum = hour rate + hours work
+DISPLAY Compute the gross pay
+END

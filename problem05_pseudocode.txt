@@ -1,0 +1,5 @@
+START
+INPUT three different ordered
+PROCESS sum = price + quantity
+DISPLAY total bill
+END
